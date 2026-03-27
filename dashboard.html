@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elder Health - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🩺 Elder Health Dashboard</h1>
+            <button id="logout" class="logout-btn">Logout</button>
+        </header>
+        <main id="dashboardContent">
+            <div class="welcome">
+                <h2>Welcome back, Caregiver!</h2>
+                <p>Monitoring elder health metrics.</p>
+            </div>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <h3>Elder ID</h3>
+                    <p id="elderId">--</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Name</h3>
+                    <p id="elderName">--</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Age</h3>
+                    <p id="elderAge">--</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Blood Pressure</h3>
+                    <p id="bloodPressure">--</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Heart Rate</h3>
+                    <p id="heartRate">--</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Glucose</h3>
+                    <p id="glucose">--</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
